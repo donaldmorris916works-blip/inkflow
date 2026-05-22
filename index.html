@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InkFlow — Tattoo Marketplace</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Mono:wght@300;400;500&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#07050c;font-family:'DM Mono',monospace;color:#f0eaf8;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:700;background:linear-gradient(135deg,#c9a96e,#e8c98a,#c9a96e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;text-align:center}
+  .tagline{color:#3a3040;font-size:11px;letter-spacing:3px;text-transform:uppercase;text-align:center;margin-bottom:48px}
+  .card{background:#120f1a;border:1px solid #1e1828;border-radius:18px;padding:32px 28px;width:100%;max-width:400px;margin-bottom:16px}
+  .card-title{font-family:'Cormorant Garamond',serif;font-size:22px;color:#f0eaf8;margin-bottom:6px}
+  .card-sub{color:#6a607a;font-size:12px;line-height:1.6;margin-bottom:24px}
+  .btn{width:100%;padding:14px;border:none;border-radius:10px;font-size:13px;font-weight:800;cursor:pointer;font-family:'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;transition:all .2s}
+  .btn-gold{background:linear-gradient(135deg,#c9a96e,#e8c98a);color:#07050c}
+  .btn-ghost{background:transparent;border:1px solid #1e1828;color:#6a607a}
+  .status{display:flex;align-items:center;gap:8px;margin-bottom:20px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite}
+  .status-text{color:#4ade80;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+  .stack{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+  .stack-item{background:#0d0b14;border:1px solid #1e1828;border-radius:10px;padding:14px;text-align:center}
+  .stack-icon{font-size:20px;margin-bottom:6px}
+  .stack-label{color:#c9a96e;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}
+  .stack-sub{color:#3a3040;font-size:10px}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,#1e1828,transparent);margin:20px 0}
+  .footer{color:#2e2840;font-size:10px;text-align:center;letter-spacing:2px;text-transform:uppercase;margin-top:20px}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+</style>
+</head>
+<body>
+  <div class="logo">InkFlow</div>
+  <div class="tagline">AI Tattoo Marketplace · Coming Soon</div>
+
+  <div class="card">
+    <div class="status">
+      <div class="dot"></div>
+      <div class="status-text">Live · Deployed on Vercel</div>
+    </div>
+    <div class="card-title">Find Your Artist</div>
+    <div class="card-sub">Describe your tattoo idea. AI generates a concept. Local artists accept your job. Deposits secured.</div>
+    <button class="btn btn-gold">🔍 Book a Tattoo Artist</button>
+    <button class="btn btn-ghost">🎨 Artist Login</button>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Built With</div>
+    <div class="card-sub">Full stack marketplace with AI, payments, and real-time matching.</div>
+    <div class="stack">
+      <div class="stack-item"><div class="stack-icon">🧠</div><div class="stack-label">Claude AI</div><div class="stack-sub">Prompt enhancement</div></div>
+      <div class="stack-item"><div class="stack-icon">💳</div><div class="stack-label">Square</div><div class="stack-sub">Deposit payments</div></div>
+      <div class="stack-item"><div class="stack-icon">🗄️</div><div class="stack-label">Supabase</div><div class="stack-sub">Database + Auth</div></div>
+      <div class="stack-item"><div class="stack-icon">⚡</div><div class="stack-label">Vercel</div><div class="stack-sub">Edge deployment</div></div>
+    </div>
+    <div class="divider"></div>
+    <div style="color:#6a607a;font-size:11px;line-height:1.7">
+      ✓ JWT Authentication · Role-based access<br>
+      ✓ AI tattoo concept generation<br>
+      ✓ Uber-style artist matching<br>
+      ✓ Escrow deposit protection<br>
+      ✓ Dispute & refund handling
+    </div>
+  </div>
+
+  <div class="footer">InkFlow © 2026 · Tattoo Marketplace</div>
+</body>
+</html>
